@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -35,37 +36,38 @@
 
 <body class="hold-transition layout-top-nav">
 
-<div class="wrapper">
+    <div class="wrapper">
 
-    <!-- 🔝 NAVBAR -->
-    @include('layouts.tamu.navbar')
+        <!-- 🔝 NAVBAR -->
+        @include('layouts.tamu.navbar')
 
-    <!-- 🔻 CONTENT -->
-    <div class="content-wrapper">
+        <!-- 🔻 CONTENT -->
+        <div class="content-wrapper">
 
-        <div class="content pt-3">
-            <div class="container">
+            <div class="content pt-3">
+                <div class="container">
 
-                @yield('content')
+                    @yield('content')
 
+                </div>
             </div>
+
         </div>
+
+        <!-- 🔚 FOOTER -->
+        @include('layouts.tamu.footer')
 
     </div>
 
-    <!-- 🔚 FOOTER -->
-    @include('layouts.tamu.footer')
+    <!-- jQuery -->
+    <script src="{{ asset('plugins/jquery/jquery.min.js') }}"></script>
 
-</div>
+    <!-- Bootstrap -->
+    <script src="{{ asset('plugins/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
 
-<!-- jQuery -->
-<script src="{{ asset('plugins/jquery/jquery.min.js') }}"></script>
-
-<!-- Bootstrap -->
-<script src="{{ asset('plugins/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
-
-<!-- AdminLTE -->
-<script src="{{ asset('dist/js/adminlte.min.js') }}"></script>
+    <!-- AdminLTE -->
+    <script src="{{ asset('dist/js/adminlte.min.js') }}"></script>
 
 </body>
+
 </html>

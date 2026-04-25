@@ -2,46 +2,88 @@
 
 @section('content')
 
-<div class="container mt-5" style="max-width:500px">
+<div class="row justify-content-center mt-5">
 
-    <div class="card">
-        <div class="card-header text-center">
-            <h4>Login Penyewa</h4>
-        </div>
+<div class="col-md-6 col-lg-5">
 
-        <div class="card-body">
+<div class="card card-primary card-outline shadow-lg">
 
-            <form action="#" method="POST">
-                @csrf
+<div class="card-header text-center">
+<h2 class="mb-2">
+<i class="fas fa-user-circle text-primary"></i>
+Login Penyewa
+</h2>
 
-                <div class="form-group">
-                    <label>Username</label>
-                    <input type="text" name="username" class="form-control" required>
-                </div>
+<p class="text-muted">
+Masuk menggunakan username
+</p>
+</div>
 
-                <div class="form-group">
-                    <label>Password</label>
-                    <input type="password" name="password" class="form-control" required>
-                </div>
 
-                <button class="btn btn-success btn-block">
-                    Login
-                </button>
+<div class="card-body">
 
-            </form>
+<form action="{{ route('login.penyewa.post') }}" method="POST">
+@csrf
 
-        </div>
+<div class="input-group mb-3">
+<input type="text"
+name="username"
+class="form-control"
+placeholder="Username"
+required>
 
-        <div class="card-footer text-center">
-            <a href="{{ route('login.user') }}">
-                Login sebagai Admin
-            </a>
-            <br>
-            <a href="{{ route('register.penyewa') }}">
-                Belum punya akun? Daftar
-            </a>
-        </div>
-    </div>
+<div class="input-group-append">
+<div class="input-group-text">
+<span class="fas fa-user"></span>
+</div>
+</div>
+</div>
+
+
+<div class="input-group mb-3">
+<input type="password"
+name="password"
+class="form-control"
+placeholder="Password"
+required>
+
+<div class="input-group-append">
+<div class="input-group-text">
+<span class="fas fa-lock"></span>
+</div>
+</div>
+</div>
+
+
+<button type="submit"
+class="btn btn-primary btn-block">
+<i class="fas fa-sign-in-alt"></i>
+ Login
+</button>
+
+</form>
+
+<hr>
+
+<div class="text-center">
+
+<a href="{{ route('login.user') }}">
+Login sebagai Admin
+</a>
+
+<br><br>
+
+<a href="{{ route('register.penyewa') }}">
+Belum punya akun? Daftar
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
 
 </div>
 
